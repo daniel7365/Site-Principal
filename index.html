@@ -1,248 +1,130 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio - Desenvolvimento Web</title>
-
-  
-    <style>
-{
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background-color: #ebf4ff;
-    color: #1e293b;   
-    padding: 20px;
-    max-width: 1100px;
-    margin: 0 auto; 
-
-
-header {
-    background-color: #1e3a8a;
-    color: #ffffff;
-    text-align: center;
-    padding: 25px 15px;
-    border-radius: 8px 8px 0 0;
-    
-}
-
-header h1 {
-    font-size: 26px;
-    letter-spacing: 1px;
-}
-
-nav {
-    background-color: #2563eb;
-    margin-top: 2px;
-    position: fixed;
-}
-
-nav ul {
-    display: flex;
-    justify-content: center;
-    list-style: none;
-    gap: 15px;
-    padding: 10px 0;
-    backdrop-filter: bluer(10px);
-}
-
-nav ul li a {
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 14px;
-    padding: 8px 16px;
-    border-radius: 4px;
-    transition: background-color 0.2s ease;
-}
-
-nav ul li a:hover {
-    background-color: #1d4ed8; 
-}
-
-.content-container {
-    display: flex;
-    gap: 20px;
-    margin-top: 20px;
-}
-
-
-main {
-    flex: 3;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-
-article {
-    background-color: #ffffff;
-    border: 1px solid #bfdbfe;   
-    border-left: 5px solid #2563eb;
-    padding: 20px;
-    border-radius: 6px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-}
-
-article h2 {
-    color: #1e3a8a;
-    font-size: 20px;
-    margin-bottom: 10px;
-}
-
-article p {
-    font-size: 14px;
-    line-height: 1.6;
-    color: #334155;
-    margin-bottom: 12px;
-}
-
-article a {
-    display: inline-block;
-    color: #2563eb;
-    font-weight: bold;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-article a:hover {
-    color: #1d4ed8;
-    text-decoration: underline;
-}
-
-aside {
-    flex: 1;
-    background-color: #ffffff;
-    border: 1px solid #bfdbfe;
-    padding: 20px;
-    border-radius: 6px;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-    height: fit-content;
-}
-
-aside h2 {
-    color: #1e3a8a;
-    font-size: 18px;
-    margin-bottom: 15px;
-    border-bottom: 2px solid #93c5fd;
-    padding-bottom: 8px;
-}
-
-aside ul {
-    list-style: none;
-}
-
-aside ul li {
-    margin-bottom: 10px;
-}
-
-aside ul li a {
-    color: #2563eb;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    display: block;
-    padding: 6px 8px;
-    border-radius: 4px;
-    transition: background-color 0.2s ease;
-}
-
-aside ul li a:hover {
-    background-color: #eff6ff;
-    color: #1d4ed8;
-}
-
-
-footer {
-    background-color: #1e3a8a;
-    color: #ffffff;
-    text-align: center;
-    padding: 15px;
-    margin-top: 20px;
-    border-radius: 0 0 8px 8px;
-    font-size: 14px;
-}
-
-
-@media (max-width: 768px) {
-    .content-container {
-        flex-direction: column;
-    }
-}
-</style>
+    <title>VIVARIUM - Perfumaria e Cosméticos</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="Script.js" defer></script>
 </head>
 <body>
-
-    <header>
-        <h1>Portfólio de Projetos Web</h1>
-    </header>
-
-    
-    <nav>
-        <ul>
-            <li><a href="https://daniel7365.github.io/Programa-o-Web-I/" target="_blank">INÍCIO</a></li>
-            <li><a href="https://daniel7365.github.io/Experiencia-Profissional/" target="_blank">EXPERIÊNCIA</a></li>
-            <li><a href="https://daniel7365.github.io/Formul-rio/" target="_blank">FORMULÁRIO</a></li>
+    <nav class="menu">
+        <ul id="lista">
+            <li><strong><a href="#Sobre">Início</a></strong></li>
+            <li><strong><a href="#Perfumes">Perfumes</a></strong></li>
+            <li><strong><a href="#Maquiagens">Maquiagens</a></strong></li>
+            <li><strong><a href="#Pele">Cuidados com a pele</a></strong></li>
+            <li><strong><a href="#Cabelos">Cabelos</a></strong></li>
+            <li><strong><a href="#Contatos">Contatos</a></strong></li>
         </ul>
     </nav>
 
-  
-    <div class="content-container">
+   <header>
+        <img src="logomarca.jpg" alt="VIVARIUM - Perfumaria e Cosméticos">
+        <!-- H1 usado no Exercício 3 de forma natural -->
+        <h1 id="titulo-boas-vindas">Bem-vindo à VIVARIUM Perfumaria & Cosméticos</h1>
+        <div class="controles-experiencia">
+            <button id="btn-alterar-titulo" type="button">Personalizar Saudação</button>
+            <button id="btn-alterar-fundo" type="button">Alternar Ambiente</button>
+        </div>
+    </header>
 
+    <main>
+        <!-- Seção Sobre Nós -->
+        <section id="Sobre">
+            <h2>Conheça um pouco sobre a gente</h2>
+            <article class="card-produto">
+                <h3>Sobre Nós</h3>
+                <p>A <i>VIVARIUM</i> é uma loja de perfumaria e cosméticos que oferece produtos de alta qualidade para o seu bem-estar e autoestima.</p>
+                <p>Além de fragrâncias exclusivas, contamos com linhas completas de higiene, maquiagem e tratamentos estéticos.</p>
+            </article>
+            <article class="card-produto">
+                <h3>Nossa Missão</h3>
+                <p>Proporcionar experiências sensoriais únicas através de marcas renomadas e atendimento personalizado.</p>
+                <p>Acreditamos que o autocuidado transforma o seu dia.</p>
+            </article>
+            <article class="card-produto">
+                <h3>Qualidade Garantida</h3>
+                <p>Trabalhamos apenas com produtos originais, dermatologicamente testados e aprovados.</p>
+                <p>Compromisso com a sustentabilidade e respeito aos animais (Cruelty-Free).</p>
+            </article>
+        </section>
 
-        <main>
+        <!-- Seção de Categorias / Produtos -->
+        <section id="Secao2">
+            <h2>Nossos Destaques</h2>
             
-
-            <article>
-                <h2>Programação para Internet</h2>
-                <p>Repositório principal da disciplina com exercícios e práticas desenvolvidas em HTML, CSS e JavaScript.</p>
-                <p>
-                    <a href="https://daniel7365.github.io/Programa-o-Web-I/" target="_blank">
-                        Acessar Projeto no GitHub Pages &rarr;
-                    </a>
-                </p>
+            <article class="card-produto card-perfumes" id="Perfumes">
+                <h3>Perfumes</h3>
+                <p>Fragrâncias importadas e nacionais, do floral suave ao amadeirado marcante.</p>
+                <p>Opções masculinas, femininas e unissex para todas as ocasiões.</p>
             </article>
 
-            <article>
-                <h2>Formulário Interativo</h2>
-                <p>Página de formulário desenvolvida com validação de campos e layout estilizado.</p>
-                <p>
-                    <a href="https://daniel7365.github.io/Formul-rio/" target="_blank">
-                        Acessar Formulário &rarr;
-                    </a>
-                </p>
+            <article class="card-produto card-maquiagens" id="Maquiagens">
+                <h3>Maquiagens</h3>
+                <p>Bases de alta cobertura, batons, paletas de sombras e itens para realçar sua beleza natural.</p>
+                <p>Texturas leves e longa duração para o dia a dia ou eventos especiais.</p>
             </article>
 
-            <article>
-                <h2>Experiência Profissional</h2>
-                <p>Detalhes sobre atividades de estágio, projetos freelance e acadêmicos.</p>
-                <p>
-                    <a href="https://daniel7365.github.io/Experiencia-Profissional/" target="_blank">Veja as experiências profissionais em detalhes &rarr;</a>
-                </p>
+            <article class="card-produto card-pele" id="Pele">
+                <h3>Cuidados com a Pele</h3>
+                <p>Hidratantes faciais, séruns, protetores solares e esfoliantes para todos os tipos de pele.</p>
+                <p>Monte sua rotina de skincare completa conosco.</p>
             </article>
 
-        </main>
+            <article class="card-produto card-cabelos" id="Cabelos">
+                <h3>Cabelos</h3>
+                <p>Shampoos, condicionadores, máscaras de tratamento e finalizadores profissionais.</p>
+                <p>Soluções para hidratação, nutrição e reconstrução capilar.</p>
+            </article>
 
-        <aside>
-            <h2>Links Rápidos</h2>
-            <ul>
-                <li><a href="https://daniel7365.github.io/Programa-o-Web-I/" target="_blank">Programa-o-Web-I</a></li>
-                <li><a href="https://daniel7365.github.io/Formul-rio/" target="_blank">Formulário</a></li>
-                <li><a href="https://daniel7365.github.io/Experiencia-Profissional/" target="_blank">Experiência Profissional</a></li>
-            </ul>
-        </aside>
+            <!-- Exercícios 1 e 2 disfarçados como Simulador de Compras -->
+            <article class="card-produto">
+                <h3>Simulador de Compras & Kits</h3>
+                <p>Planeje seu investimento em autocuidado calculando o valor de dois itens ou montando um kit completo.</p>
+                <div class="botoes-luxo">
+                    <button id="btn-somar-dois" type="button">Calcular Combo (2 Itens)</button>
+                    <button id="btn-somar-varios" type="button">Montar Kit Completo</button>
+                </div>
+            </article>
+        </section>
 
-    </div>
+        <!-- Exercício 4 disfarçado como Lista de Desejos -->
+        <section id="Wishlist" class="card-produto">
+            <h2>Sua Lista de Desejos</h2>
+            <p>Anote fragrâncias, tons de maquiagem ou tratamentos que você deseja experimentar na loja:</p>
+            <div class="wishlist-form">
+                <input type="text" id="input-palavra" placeholder="Ex.: Perfume amadeirado, Sérum facial...">
+                <button id="btn-adicionar-palavra" type="button">Salvar na Lista</button>
+            </div>
+            <ul id="lista-palavras"></ul>
+        </section>
 
-   
-    <footer>
-        <p>&copy; 2026 Daniel - Todos os direitos reservados.</p>
+        <!-- Exercício 5 disfarçado como Clube VIVARIUM (Login) -->
+        <section id="ClubeVivarium" class="card-produto">
+            <h2>Clube VIVARIUM — Área do Cliente</h2>
+            <p>Acesse sua conta para acompanhar pedidos e benefícios exclusivos.</p>
+            <form id="form-login" class="form-luxo" novalidate>
+                <div id="grupo-email" class="campo-grupo">
+                    <label for="campo-email">E-mail</label>
+                    <input type="email" id="campo-email" placeholder="cliente@vivarium.com.br">
+                </div>
+
+                <div id="grupo-senha" class="campo-grupo">
+                    <label for="campo-senha">Senha</label>
+                    <input type="password" id="campo-senha" placeholder="Digite sua senha">
+                </div>
+
+                <button id="btn-login" type="submit">Acessar Conta</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="Contatos">
+        <h2>Entre em Contato</h2>
+        <p><strong>Endereço:</strong> Rua das Flores, 123 - Centro</p>
+        <p><strong>Telefone / WhatsApp:</strong> (11) 99999-9999</p>
+        <p>&copy; 2026 VIVARIUM Perfumaria e Cosméticos. Todos os direitos reservados.</p>
     </footer>
 
 </body>
-</html>
