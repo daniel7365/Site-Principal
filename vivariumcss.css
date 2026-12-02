@@ -1,0 +1,254 @@
+
+body {
+    background-image: url('VIVARIUM.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth; 
+}
+
+
+.menu {
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 15px 0;
+    border-radius: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px black;
+}
+
+#lista {
+    display: flex;
+    list-style-type: none;
+    gap: 100px;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(79, 57, 3);
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FF8C00;
+    background-color: rgb(244, 247, 249);
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+
+header {
+    text-align: center;
+    padding: 10px 10px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+    h1{
+        background-color: rgba(255, 255, 255, 0.474);
+    }
+}
+
+
+h1{
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    color: rgb(104, 30, 3);
+}
+
+#Secao2 {
+    color: white;
+    text-align: center;
+}
+#Sobre h2{
+    text-align: center;
+    color: rgb(104, 30, 3);
+}
+
+
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.card-produto{
+    position: relative;
+    padding: 50px 20px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    color: white;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    
+    
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+.card-produto::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.55); 
+    z-index: 1;
+    transition: background-color 0.4s ease; 
+}
+
+
+.card-produto > * {
+    position: relative;
+    z-index: 2;
+}
+
+.card-produto h3 {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+
+.card-produto:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4); 
+}
+
+.card-produto:hover::before {
+    background-color: rgba(0, 0, 0, 0.25); 
+}
+
+
+
+.card-perfumes {
+    background-image: url('perfume.jpg');
+}
+
+.card-maquiagens {
+    background-image: url('Maquiagem.jpg');
+}
+
+.card-pele {
+    background-image: url('pele.jpg'); 
+}
+
+.card-cabelos {
+    background-image: url('cabelo.jpg'); 
+}
+
+
+footer {
+    background-color: #1f1f1f;
+    color: #e0e0e0;
+    padding: 40px 20px;
+    margin-top: 60px;
+    text-align: center;
+    border-top: 2px solid rgba(225, 193, 14, 0.966);
+}
+
+nav a.ativo-js {
+    color: #1f1f1f;
+    background-color: #FFD700;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+
+button {
+    background: linear-gradient(135deg, #DAA520, #B8860B);
+    color: #1f1f1f;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 6px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(218, 165, 32, 0.5);
+}
+
+.controles-experiencia,
+.botoes-luxo {
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #DAA520;
+    background-color: rgba(255, 255, 255, 0.92);
+    color: #1f1f1f;
+    font-size: 0.95rem;
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+#lista-palavras {
+    list-style: none;
+    padding: 0;
+    max-width: 420px;
+    margin: 15px auto 0 auto;
+}
+
+#lista-palavras li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(218, 165, 32, 0.5);
+    padding: 8px 14px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+#lista-palavras li button {
+    padding: 4px 10px;
+    margin: 0;
+    background: #8b0000;
+    color: #fff;
+}
+
+
+.form-luxo {
+    max-width: 340px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.campo-grupo {
+    margin-bottom: 14px;
+}
+
+.campo-grupo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #FFD700;
+}
